@@ -1,0 +1,20 @@
+{
+    "name": "png-compressor",
+    "version": "1.0.0",
+    "description": "递归压缩 PNG 图片的工具",
+    "main": "compress-png.js",
+    "scripts": {
+        "start": "node compress-png.js"
+    },
+    "dependencies": {
+        "sharp": "^0.33.0"
+    },
+    "keywords": [
+        "png",
+        "compression",
+        "image",
+        "optimization"
+    ],
+    "author": "",
+    "license": "MIT"
+}
